@@ -8,6 +8,12 @@
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B)
 ![Status](https://img.shields.io/badge/Status-Research_Prototype-green)
 
+## Live Interactive Research Dashboard
+
+[Launch SENTINEL-XAI V2 Dashboard](https://sentinel-xai.streamlit.app)
+
+Explore model performance, confusion matrices, permutation feature importance, and attack-category recall directly in your browser. No local installation is required.
+
 ## Abstract
 
 SENTINEL-XAI is an undergraduate cybersecurity research prototype investigating machine learning-based network intrusion detection and model interpretability.
