@@ -247,3 +247,19 @@ GitHub: https://github.com/yatharth10-coder
 
 This repository is intended for educational and experimental research purposes.
 
+## Research Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/Screenshot%202026-12-06%20141710.png)
+
+### 2. Machine Learning Model Comparison
+![Model Comparison](screenshots/Screenshot%202026-12-06%20141734.png)
+
+### 3. Confusion Matrix Analysis
+![Confusion Matrix](screenshots/Screenshot%202026-12-06%20141756.png)
+
+### 4. Explainable AI - Permutation Feature Importance
+![Feature Importance](screenshots/Screenshot%202026-12-06%20141813.png)
+
+### 5. Attack Category Recall
+![Attack Recall](screenshots/Screenshot%202026-12-06%20141834.png)
